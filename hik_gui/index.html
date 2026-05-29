@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIK Voice Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Drag handle (invisible, for moving the window) -->
+  <div id="drag-bar"></div>
+
+  <!-- Connection badge -->
+  <div id="connection-badge" class="badge disconnected">
+    <span class="dot"></span>
+    <span id="badge-text">Offline</span>
+  </div>
+
+  <!-- Main orb container -->
+  <div id="orb-container">
+    <canvas id="orb-canvas" width="200" height="200"></canvas>
+    <div id="orb" class="sleeping" title="Click to wake">
+      <div class="orb-inner"></div>
+      <div class="orb-glow"></div>
+    </div>
+    <span id="orb-label">Sleeping</span>
+  </div>
+
+  <!-- Text pill (user input + response) -->
+  <div id="text-pill" class="hidden">
+    <div id="pill-user" class="pill-line user"></div>
+    <div id="pill-response" class="pill-line response"></div>
+  </div>
+
+  <!-- Chat history -->
+  <div id="chat-history">
+    <div id="chat-messages"></div>
+  </div>
+
+  <!-- Settings panel (slide-up) -->
+  <div id="settings-panel" class="hidden">
+    <div class="settings-header">
+      <span>Settings</span>
+      <button id="settings-close" title="Close">✕</button>
+    </div>
+    <div class="settings-body">
+      <label>
+        <span>Wake Sensitivity</span>
+        <input type="range" id="setting-sensitivity" min="0" max="100" value="50">
+        <span id="sensitivity-value">0.5</span>
+      </label>
+      <label>
+        <span>TTS Speed</span>
+        <input type="range" id="setting-tts-speed" min="50" max="200" value="100">
+        <span id="speed-value">1.0x</span>
+      </label>
+      <label>
+        <span>Network Mode</span>
+        <select id="setting-network-mode">
+          <option value="auto">Auto</option>
+          <option value="online">Online</option>
+          <option value="offline">Offline</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <!-- Settings toggle button -->
+  <button id="settings-toggle" title="Settings">⚙</button>
+
+  <!-- Error toast -->
+  <div id="error-toast" class="hidden">
+    <span id="error-text"></span>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

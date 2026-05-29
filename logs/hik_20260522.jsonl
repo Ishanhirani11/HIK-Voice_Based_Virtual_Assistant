@@ -1,0 +1,437 @@
+{"timestamp": "2026-05-22 17:51:01,058", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:51:01,059", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x108227380>"}
+{"timestamp": "2026-05-22 17:51:01,059", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-22 17:51:01,059", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:51:01,059", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-22 17:51:01,059", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:51:01,059", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-22 17:51:01,091", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Fri, 22 May 2026 12:21:01 GMT'), (b'Content-Length', b'1328')])"}
+{"timestamp": "2026-05-22 17:51:01,091", "level": "INFO", "message": "HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:51:01,091", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-22 17:51:01,091", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:51:01,091", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:51:01,091", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:51:01,092", "level": "DEBUG", "message": "Using selector: KqueueSelector"}
+{"timestamp": "2026-05-22 17:51:01,272", "level": "DEBUG", "message": "Environment variable FAISS_OPT_LEVEL is not set, so let's pick the instruction set according to the current CPU"}
+{"timestamp": "2026-05-22 17:51:01,272", "level": "INFO", "message": "Loading faiss."}
+{"timestamp": "2026-05-22 17:51:01,297", "level": "INFO", "message": "Successfully loaded faiss."}
+{"timestamp": "2026-05-22 17:51:01,316", "level": "INFO", "message": "server listening on 127.0.0.1:8765"}
+{"timestamp": "2026-05-22 17:51:02,422", "level": "DEBUG", "message": "= connection is CONNECTING"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< GET / HTTP/1.1"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< Sec-WebSocket-Version: 13"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< Sec-WebSocket-Key: NaVXYgGrYsbOdGf9jes64w=="}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< Connection: Upgrade"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< Upgrade: websocket"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< Sec-WebSocket-Extensions: permessage-deflate; client_max_window_bits"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "< Host: 127.0.0.1:8765"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> HTTP/1.1 101 Switching Protocols"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> Date: Fri, 22 May 2026 12:21:02 GMT"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> Upgrade: websocket"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> Connection: Upgrade"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> Sec-WebSocket-Accept: 5zvUuGmcJBv9zoBry7RiGrLsPFY="}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> Sec-WebSocket-Extensions: permessage-deflate; server_max_window_bits=12; client_max_window_bits=12"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "> Server: Python/3.14 websockets/16.0"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "DEBUG", "message": "= connection is OPEN"}
+{"timestamp": "2026-05-22 17:51:02,472", "level": "INFO", "message": "connection open"}
+{"timestamp": "2026-05-22 17:51:02,476", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:51:05,635", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-22 17:51:05,636", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-22 17:51:05,660", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:51:07,388", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Yes?"}}' [57 bytes]"}
+{"timestamp": "2026-05-22 17:51:08,703", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:51:12,915", "level": "INFO", "message": "Processing audio with duration 00:02.160"}
+{"timestamp": "2026-05-22 17:51:12,924", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-22 17:51:12,925", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:02.160]"}
+{"timestamp": "2026-05-22 17:51:12,946", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-22 17:51:13,232", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "How are you?"}}' [66 bytes]"}
+{"timestamp": "2026-05-22 17:51:13,238", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:51:13,239", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:51:13,239", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:51:13,239", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11f459950>"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:51:13,240", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:16,004", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Fri, 22 May 2026 12:21:16 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-22 17:51:16,008", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:51:16,009", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:17,756", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:51:17,757", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:51:17,757", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:51:17,767", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...hank you for asking."}}' [100 bytes]"}
+{"timestamp": "2026-05-22 17:51:20,666", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:51:21,445", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...ings like humans do,"}}' [90 bytes]"}
+{"timestamp": "2026-05-22 17:51:22,474", "level": "DEBUG", "message": "> PING 15 de 88 d6 [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:51:22,474", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-22 17:51:22,476", "level": "DEBUG", "message": "< PONG 15 de 88 d6 [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:51:22,477", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-22 17:51:24,233", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...ike assistance with."}}' [130 bytes]"}
+{"timestamp": "2026-05-22 17:51:28,693", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...an I help you today?"}}' [78 bytes]"}
+{"timestamp": "2026-05-22 17:51:32,343", "level": "INFO", "message": "Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2."}
+{"timestamp": "2026-05-22 17:51:32,472", "level": "DEBUG", "message": "Active modality config: {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}"}
+{"timestamp": "2026-05-22 17:51:32,600", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:51:32,600", "level": "INFO", "message": "Processing audio with duration 00:00.960"}
+{"timestamp": "2026-05-22 17:51:32,625", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-22 17:51:32,625", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:00.960]"}
+{"timestamp": "2026-05-22 17:51:32,631", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-22 17:51:32,973", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.034773 < -1.000000)"}
+{"timestamp": "2026-05-22 17:51:33,291", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.2 (-1.034773 < -1.000000)"}
+{"timestamp": "2026-05-22 17:51:33,554", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.4 (-1.034773 < -1.000000)"}
+{"timestamp": "2026-05-22 17:51:33,792", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.6 (-1.368371 < -1.000000)"}
+{"timestamp": "2026-05-22 17:51:34,765", "level": "DEBUG", "message": "Compression ratio threshold is not met with temperature 0.8 (8.268293 > 2.400000)"}
+{"timestamp": "2026-05-22 17:51:35,053", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 1.0 (-1.857769 < -1.000000)"}
+{"timestamp": "2026-05-22 17:51:35,054", "level": "DEBUG", "message": "Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000"}
+{"timestamp": "2026-05-22 17:51:35,055", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text...going to go over to."}}' [78 bytes]"}
+{"timestamp": "2026-05-22 17:51:35,064", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:51:35,065", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:51:35,066", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:51:35,067", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-22 17:51:35,067", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-22 17:51:35,067", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:51:35,068", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x124e639d0>"}
+{"timestamp": "2026-05-22 17:51:35,068", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:35,068", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:51:35,068", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:35,068", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:51:35,068", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:35,401", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Fri, 22 May 2026 12:21:35 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-22 17:51:35,402", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:51:35,403", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:51:36,783", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:51:36,784", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:51:36,784", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:51:36,803", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...entence got cut off."}}' [93 bytes]"}
+{"timestamp": "2026-05-22 17:51:36,805", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:51:39,772", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"... or going somewhere."}}' [118 bytes]"}
+{"timestamp": "2026-05-22 17:51:42,474", "level": "DEBUG", "message": "> PING f3 91 75 89 [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:51:42,475", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-22 17:51:42,479", "level": "DEBUG", "message": "< PONG f3 91 75 89 [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:51:42,479", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-22 17:51:43,478", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...that thought for me?"}}' [88 bytes]"}
+{"timestamp": "2026-05-22 17:51:45,828", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...here are you headed?"}}' [74 bytes]"}
+{"timestamp": "2026-05-22 17:51:47,617", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:51:48,196", "level": "INFO", "message": "Processing audio with duration 00:00.640"}
+{"timestamp": "2026-05-22 17:51:48,203", "level": "INFO", "message": "VAD filter removed 00:00.640 of audio"}
+{"timestamp": "2026-05-22 17:51:48,203", "level": "DEBUG", "message": "VAD filter kept the following audio segments: "}
+{"timestamp": "2026-05-22 17:51:48,218", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...till here. Go ahead."}}' [78 bytes]"}
+{"timestamp": "2026-05-22 17:51:50,639", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:51:51,155", "level": "INFO", "message": "Processing audio with duration 00:00.560"}
+{"timestamp": "2026-05-22 17:51:51,160", "level": "INFO", "message": "VAD filter removed 00:00.560 of audio"}
+{"timestamp": "2026-05-22 17:51:51,160", "level": "DEBUG", "message": "VAD filter kept the following audio segments: "}
+{"timestamp": "2026-05-22 17:51:51,174", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Going to sleep."}}' [68 bytes]"}
+{"timestamp": "2026-05-22 17:51:51,174", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Going to sleep."}}' [68 bytes]"}
+{"timestamp": "2026-05-22 17:51:51,806", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:51:53,014", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-22 17:51:57,337", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Yes?"}}' [57 bytes]"}
+{"timestamp": "2026-05-22 17:51:58,652", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:00,916", "level": "INFO", "message": "Processing audio with duration 00:02.320"}
+{"timestamp": "2026-05-22 17:52:00,934", "level": "INFO", "message": "VAD filter removed 00:00.400 of audio"}
+{"timestamp": "2026-05-22 17:52:00,934", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.400 -> 00:02.320]"}
+{"timestamp": "2026-05-22 17:52:00,937", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-22 17:52:01,243", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "Tell me a joke."}}' [69 bytes]"}
+{"timestamp": "2026-05-22 17:52:01,246", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:01,247", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:01,247", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:01,247", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-22 17:52:01,247", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-22 17:52:01,247", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:52:01,248", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x124f44180>"}
+{"timestamp": "2026-05-22 17:52:01,248", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:01,248", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:52:01,248", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:01,248", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:52:01,248", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:01,533", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Fri, 22 May 2026 12:22:01 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-22 17:52:01,534", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:52:01,534", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:03,667", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:52:03,667", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:52:03,668", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:52:03,686", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...asked the librarian,"}}' [105 bytes]"}
+{"timestamp": "2026-05-22 17:52:03,686", "level": "DEBUG", "message": "> PING 1f bd d1 87 [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:52:03,686", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-22 17:52:03,700", "level": "DEBUG", "message": "< PONG 1f bd d1 87 [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:52:03,701", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-22 17:52:06,810", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:52:07,162", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...\u00f6dinger\'s cat?"}}' [121 bytes]"}
+{"timestamp": "2026-05-22 17:52:11,061", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...f it\'s here or not."}}' [135 bytes]"}
+{"timestamp": "2026-05-22 17:52:15,936", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "\\""}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:17,824", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:18,596", "level": "INFO", "message": "Processing audio with duration 00:00.880"}
+{"timestamp": "2026-05-22 17:52:18,605", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-22 17:52:18,605", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:00.880]"}
+{"timestamp": "2026-05-22 17:52:18,611", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-22 17:52:18,933", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.098280 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:19,136", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.2 (-1.098280 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:19,306", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.4 (-1.098280 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:19,670", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.6 (-1.098280 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:20,306", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.8 (-1.298333 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:20,889", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 1.0 (-2.066369 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:20,890", "level": "DEBUG", "message": "Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000"}
+{"timestamp": "2026-05-22 17:52:20,891", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "Thank you."}}' [64 bytes]"}
+{"timestamp": "2026-05-22 17:52:20,893", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:20,893", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:20,893", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:20,894", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-22 17:52:20,894", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-22 17:52:20,895", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:52:20,896", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x124f45a70>"}
+{"timestamp": "2026-05-22 17:52:20,896", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:20,896", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:52:20,896", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:20,896", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:52:20,896", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:21,211", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Fri, 22 May 2026 12:22:21 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-22 17:52:21,212", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:52:21,212", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:22,592", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:52:22,593", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:52:22,593", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:52:22,617", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "You\'re welcome."}}' [68 bytes]"}
+{"timestamp": "2026-05-22 17:52:22,620", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:52:23,687", "level": "DEBUG", "message": "> PING c5 9d 68 cf [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:52:23,688", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-22 17:52:23,690", "level": "DEBUG", "message": "< PONG c5 9d 68 cf [binary, 4 bytes]"}
+{"timestamp": "2026-05-22 17:52:23,690", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-22 17:52:24,164", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...are a joke with you."}}' [88 bytes]"}
+{"timestamp": "2026-05-22 17:52:26,636", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...r ask for help with?"}}' [141 bytes]"}
+{"timestamp": "2026-05-22 17:52:31,243", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:31,715", "level": "INFO", "message": "Processing audio with duration 00:00.560"}
+{"timestamp": "2026-05-22 17:52:31,722", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-22 17:52:31,722", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:00.560]"}
+{"timestamp": "2026-05-22 17:52:31,727", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-22 17:52:32,007", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "You"}}' [57 bytes]"}
+{"timestamp": "2026-05-22 17:52:32,009", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:32,009", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:32,009", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x124dbdd90>"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:52:32,010", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:32,011", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:52:32,011", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:32,862", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Fri, 22 May 2026 12:22:32 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-22 17:52:32,863", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:52:32,864", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:34,892", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:52:34,892", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:52:34,892", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:52:34,914", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...e got cut off again."}}' [99 bytes]"}
+{"timestamp": "2026-05-22 17:52:37,623", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:52:38,081", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...ot coming out right?"}}' [116 bytes]"}
+{"timestamp": "2026-05-22 17:52:41,961", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...in our conversation?"}}' [95 bytes]"}
+{"timestamp": "2026-05-22 17:52:43,688", "level": "DEBUG", "message": "> PING '*exq' [text, 4 bytes]"}
+{"timestamp": "2026-05-22 17:52:43,689", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-22 17:52:43,689", "level": "DEBUG", "message": "< PONG '*exq' [text, 4 bytes]"}
+{"timestamp": "2026-05-22 17:52:43,690", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-22 17:52:44,941", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...n and help if I can."}}' [102 bytes]"}
+{"timestamp": "2026-05-22 17:52:48,495", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:48,995", "level": "INFO", "message": "Processing audio with duration 00:00.560"}
+{"timestamp": "2026-05-22 17:52:48,999", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-22 17:52:48,999", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:00.560]"}
+{"timestamp": "2026-05-22 17:52:49,002", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-22 17:52:50,408", "level": "DEBUG", "message": "Compression ratio threshold is not met with temperature 0.0 (11.771930 > 2.400000)"}
+{"timestamp": "2026-05-22 17:52:52,625", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": fals....65, "tts_speed": 1.0}}' [113 bytes]"}
+{"timestamp": "2026-05-22 17:52:52,646", "level": "DEBUG", "message": "Compression ratio threshold is not met with temperature 0.2 (18.893617 > 2.400000)"}
+{"timestamp": "2026-05-22 17:52:52,898", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.4 (-1.261127 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:55,129", "level": "DEBUG", "message": "Compression ratio threshold is not met with temperature 0.6 (10.100000 > 2.400000)"}
+{"timestamp": "2026-05-22 17:52:55,343", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.8 (-1.261127 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:56,198", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 1.0 (-1.017178 < -1.000000)"}
+{"timestamp": "2026-05-22 17:52:56,198", "level": "DEBUG", "message": "Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000"}
+{"timestamp": "2026-05-22 17:52:56,199", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "You"}}' [57 bytes]"}
+{"timestamp": "2026-05-22 17:52:56,202", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-22 17:52:56,202", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:56,202", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x124d6b240>"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-22 17:52:56,203", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:57,059", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Fri, 22 May 2026 12:22:57 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-22 17:52:57,063", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-22 17:52:57,064", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-22 17:52:58,461", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-22 17:52:58,462", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-22 17:52:58,462", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-22 17:52:58,463", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,473", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,474", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,496", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,497", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,497", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,498", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,498", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,498", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,499", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,499", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,499", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,499", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,500", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,500", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,500", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,501", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,501", "level": "ERROR", "message": "Exception in callback Queue.put_nowait()
+handle: <_ThreadSafeHandle Queue.put_nowait()>"}
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/asyncio/queues.py", line 166, in put_nowait
+    raise QueueFull
+asyncio.queues.QueueFull
+{"timestamp": "2026-05-22 17:52:58,501", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Another \\"you\\"."}}' [69 bytes]"}
+{"timestamp": "2026-05-22 17:53:00,075", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...n example of myself,"}}' [94 bytes]"}
+{"timestamp": "2026-05-22 17:53:01,982", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "shutting_down"}}' [60 bytes]"}
+{"timestamp": "2026-05-22 17:53:02,111", "level": "DEBUG", "message": "< EOF"}
+{"timestamp": "2026-05-22 17:53:02,111", "level": "DEBUG", "message": "> EOF"}
+{"timestamp": "2026-05-22 17:53:02,111", "level": "DEBUG", "message": "< EOF"}
+{"timestamp": "2026-05-22 17:53:02,111", "level": "DEBUG", "message": "= connection is CLOSED"}
+{"timestamp": "2026-05-22 17:53:02,111", "level": "INFO", "message": "server closing"}
+{"timestamp": "2026-05-22 17:53:02,111", "level": "INFO", "message": "server closed"}

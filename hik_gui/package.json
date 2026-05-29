@@ -1,0 +1,16 @@
+{
+  "name": "hik-gui",
+  "version": "1.0.0",
+  "description": "HIK Voice Assistant — Electron GUI Overlay",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "dependencies": {
+    "electron": "^28.3.3",
+    "ws": "^8.16.0"
+  },
+  "author": "HIK Project",
+  "license": "MIT"
+}

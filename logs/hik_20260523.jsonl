@@ -1,0 +1,314 @@
+{"timestamp": "2026-05-23 10:51:06,817", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:51:06,819", "level": "DEBUG", "message": "connect_tcp.failed exception=ConnectError(ConnectionRefusedError(61, 'Connection refused'))"}
+{"timestamp": "2026-05-23 10:51:06,819", "level": "DEBUG", "message": "Using selector: KqueueSelector"}
+{"timestamp": "2026-05-23 10:51:07,114", "level": "DEBUG", "message": "Environment variable FAISS_OPT_LEVEL is not set, so let's pick the instruction set according to the current CPU"}
+{"timestamp": "2026-05-23 10:51:07,114", "level": "INFO", "message": "Loading faiss."}
+{"timestamp": "2026-05-23 10:51:07,147", "level": "INFO", "message": "Successfully loaded faiss."}
+{"timestamp": "2026-05-23 10:51:07,182", "level": "INFO", "message": "server listening on 127.0.0.1:8765"}
+{"timestamp": "2026-05-23 10:51:08,311", "level": "DEBUG", "message": "= connection is CONNECTING"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< GET / HTTP/1.1"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< Sec-WebSocket-Version: 13"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< Sec-WebSocket-Key: /XYsAyFPeshiqO0/TIwDfQ=="}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< Connection: Upgrade"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< Upgrade: websocket"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< Sec-WebSocket-Extensions: permessage-deflate; client_max_window_bits"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "< Host: 127.0.0.1:8765"}
+{"timestamp": "2026-05-23 10:51:08,346", "level": "DEBUG", "message": "> HTTP/1.1 101 Switching Protocols"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "> Date: Sat, 23 May 2026 05:21:08 GMT"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "> Upgrade: websocket"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "> Connection: Upgrade"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "> Sec-WebSocket-Accept: 3P94pjdQvsWGHDDA4P89//Unxns="}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "> Sec-WebSocket-Extensions: permessage-deflate; server_max_window_bits=12; client_max_window_bits=12"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "> Server: Python/3.14 websockets/16.0"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "DEBUG", "message": "= connection is OPEN"}
+{"timestamp": "2026-05-23 10:51:08,347", "level": "INFO", "message": "connection open"}
+{"timestamp": "2026-05-23 10:51:08,428", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:51:12,494", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-23 10:51:12,495", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-23 10:51:12,603", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Yes?"}}' [57 bytes]"}
+{"timestamp": "2026-05-23 10:51:12,688", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:51:13,904", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:19,128", "level": "INFO", "message": "Processing audio with duration 00:02.480"}
+{"timestamp": "2026-05-23 10:51:19,139", "level": "INFO", "message": "VAD filter removed 00:00.816 of audio"}
+{"timestamp": "2026-05-23 10:51:19,139", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.816 -> 00:02.480]"}
+{"timestamp": "2026-05-23 10:51:19,159", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:51:19,438", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "Open Safari."}}' [66 bytes]"}
+{"timestamp": "2026-05-23 10:51:19,452", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:19,523", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Opened Safari"}}' [66 bytes]"}
+{"timestamp": "2026-05-23 10:51:21,317", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:22,658", "level": "INFO", "message": "Processing audio with duration 00:01.360"}
+{"timestamp": "2026-05-23 10:51:22,669", "level": "INFO", "message": "VAD filter removed 00:00.080 of audio"}
+{"timestamp": "2026-05-23 10:51:22,669", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.080 -> 00:01.360]"}
+{"timestamp": "2026-05-23 10:51:22,675", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:51:22,950", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.316223 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:23,191", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "I\'ll put it in."}}' [69 bytes]"}
+{"timestamp": "2026-05-23 10:51:23,195", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:23,196", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:51:23,196", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:51:23,197", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:51:23,197", "level": "DEBUG", "message": "connect_tcp.failed exception=ConnectError(ConnectionRefusedError(61, 'Connection refused'))"}
+{"timestamp": "2026-05-23 10:51:23,206", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...lama is not running."}}' [75 bytes]"}
+{"timestamp": "2026-05-23 10:51:25,162", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...fline conversations."}}' [133 bytes]"}
+{"timestamp": "2026-05-23 10:51:27,791", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:51:28,348", "level": "DEBUG", "message": "> PING 'M+ח' [text, 4 bytes]"}
+{"timestamp": "2026-05-23 10:51:28,349", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:51:28,352", "level": "DEBUG", "message": "< PONG 'M+ח' [text, 4 bytes]"}
+{"timestamp": "2026-05-23 10:51:28,353", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:51:31,739", "level": "INFO", "message": "Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2."}
+{"timestamp": "2026-05-23 10:51:31,842", "level": "DEBUG", "message": "Active modality config: {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}"}
+{"timestamp": "2026-05-23 10:51:31,957", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:35,016", "level": "INFO", "message": "Processing audio with duration 00:04.800"}
+{"timestamp": "2026-05-23 10:51:35,048", "level": "INFO", "message": "VAD filter removed 00:04.800 of audio"}
+{"timestamp": "2026-05-23 10:51:35,049", "level": "DEBUG", "message": "VAD filter kept the following audio segments: "}
+{"timestamp": "2026-05-23 10:51:35,071", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...till here. Go ahead."}}' [78 bytes]"}
+{"timestamp": "2026-05-23 10:51:37,508", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:38,695", "level": "INFO", "message": "Processing audio with duration 00:01.200"}
+{"timestamp": "2026-05-23 10:51:38,705", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-23 10:51:38,705", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:01.200]"}
+{"timestamp": "2026-05-23 10:51:38,710", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:51:38,999", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "You believe in it?"}}' [72 bytes]"}
+{"timestamp": "2026-05-23 10:51:39,001", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:39,002", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:51:39,002", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:51:39,002", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:51:39,002", "level": "DEBUG", "message": "connect_tcp.failed exception=ConnectError(ConnectionRefusedError(61, 'Connection refused'))"}
+{"timestamp": "2026-05-23 10:51:39,013", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...lama is not running."}}' [75 bytes]"}
+{"timestamp": "2026-05-23 10:51:40,962", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...fline conversations."}}' [133 bytes]"}
+{"timestamp": "2026-05-23 10:51:42,866", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:51:46,002", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:48,348", "level": "DEBUG", "message": "> PING ee 4b 93 b0 [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:51:48,349", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:51:48,350", "level": "DEBUG", "message": "< PONG ee 4b 93 b0 [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:51:48,350", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:51:48,855", "level": "INFO", "message": "Processing audio with duration 00:02.880"}
+{"timestamp": "2026-05-23 10:51:48,876", "level": "INFO", "message": "VAD filter removed 00:01.360 of audio"}
+{"timestamp": "2026-05-23 10:51:48,876", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:01.360 -> 00:02.880]"}
+{"timestamp": "2026-05-23 10:51:48,879", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:51:49,186", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.219786 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:49,457", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.2 (-1.219786 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:49,643", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.4 (-1.291848 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:49,870", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.6 (-1.262261 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:50,977", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.8 (-1.667366 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:51,238", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 1.0 (-2.164212 < -1.000000)"}
+{"timestamp": "2026-05-23 10:51:51,238", "level": "DEBUG", "message": "Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000"}
+{"timestamp": "2026-05-23 10:51:51,239", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text...think they need you."}}' [80 bytes]"}
+{"timestamp": "2026-05-23 10:51:51,241", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:51,241", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:51:51,241", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:51:51,241", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:51:51,241", "level": "DEBUG", "message": "connect_tcp.failed exception=ConnectError(ConnectionRefusedError(61, 'Connection refused'))"}
+{"timestamp": "2026-05-23 10:51:51,251", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...lama is not running."}}' [75 bytes]"}
+{"timestamp": "2026-05-23 10:51:53,203", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...fline conversations."}}' [133 bytes]"}
+{"timestamp": "2026-05-23 10:51:58,225", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:51:58,340", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:52:00,215", "level": "INFO", "message": "Processing audio with duration 00:02.080"}
+{"timestamp": "2026-05-23 10:52:00,231", "level": "INFO", "message": "VAD filter removed 00:00.656 of audio"}
+{"timestamp": "2026-05-23 10:52:00,231", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.656 -> 00:02.080]"}
+{"timestamp": "2026-05-23 10:52:00,234", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:52:00,517", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "I use it."}}' [63 bytes]"}
+{"timestamp": "2026-05-23 10:52:00,518", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:52:00,518", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:52:00,518", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:52:00,519", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:52:00,519", "level": "DEBUG", "message": "connect_tcp.failed exception=ConnectError(ConnectionRefusedError(61, 'Connection refused'))"}
+{"timestamp": "2026-05-23 10:52:00,530", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...lama is not running."}}' [75 bytes]"}
+{"timestamp": "2026-05-23 10:52:02,466", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...fline conversations."}}' [133 bytes]"}
+{"timestamp": "2026-05-23 10:52:07,580", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:52:08,349", "level": "DEBUG", "message": "> PING 93 b2 9c 28 [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:52:08,350", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:52:08,350", "level": "DEBUG", "message": "< PONG 93 b2 9c 28 [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:52:08,350", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:52:09,416", "level": "INFO", "message": "Processing audio with duration 00:01.920"}
+{"timestamp": "2026-05-23 10:52:09,433", "level": "INFO", "message": "VAD filter removed 00:00.656 of audio"}
+{"timestamp": "2026-05-23 10:52:09,434", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.656 -> 00:01.920]"}
+{"timestamp": "2026-05-23 10:52:09,439", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:52:09,719", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.019731 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:09,889", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.2 (-1.019731 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:10,070", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "Ahh"}}' [57 bytes]"}
+{"timestamp": "2026-05-23 10:52:10,072", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:52:10,073", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:52:10,073", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:52:10,073", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:52:10,074", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x121818830>"}
+{"timestamp": "2026-05-23 10:52:10,074", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:52:10,074", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-23 10:52:10,074", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:52:10,074", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-23 10:52:10,074", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:52:13,172", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Sat, 23 May 2026 05:22:13 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-23 10:52:13,177", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-23 10:52:13,178", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:52:14,712", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-23 10:52:14,713", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-23 10:52:14,713", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-23 10:52:14,731", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...ems I misunderstood."}}' [78 bytes]"}
+{"timestamp": "2026-05-23 10:52:14,833", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:52:17,277", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"... help others, right?"}}' [119 bytes]"}
+{"timestamp": "2026-05-23 10:52:21,461", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Yes,"}}' [57 bytes]"}
+{"timestamp": "2026-05-23 10:52:22,784", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...d helpful responses."}}' [156 bytes]"}
+{"timestamp": "2026-05-23 10:52:28,349", "level": "DEBUG", "message": "> PING 18 ce ce 3f [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:52:28,350", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:52:28,351", "level": "DEBUG", "message": "< PONG 18 ce ce 3f [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:52:28,352", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:52:28,999", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:52:29,917", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:52:31,495", "level": "INFO", "message": "Processing audio with duration 00:02.640"}
+{"timestamp": "2026-05-23 10:52:31,515", "level": "INFO", "message": "VAD filter removed 00:00.496 of audio"}
+{"timestamp": "2026-05-23 10:52:31,515", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.496 -> 00:02.640]"}
+{"timestamp": "2026-05-23 10:52:31,519", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:52:31,833", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.221373 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:32,110", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.2 (-1.221373 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:32,391", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.4 (-1.228137 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:32,700", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.6 (-1.189280 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:32,929", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.8 (-1.766160 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:33,150", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 1.0 (-2.098855 < -1.000000)"}
+{"timestamp": "2026-05-23 10:52:33,152", "level": "DEBUG", "message": "Reset prompt. prompt_reset_on_temperature threshold is met 1.000000 > 0.500000"}
+{"timestamp": "2026-05-23 10:52:33,152", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text...u in the next video."}}' [117 bytes]"}
+{"timestamp": "2026-05-23 10:52:33,162", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:52:33,162", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Goodbye."}}' [61 bytes]"}
+{"timestamp": "2026-05-23 10:52:33,162", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Goodbye."}}' [61 bytes]"}
+{"timestamp": "2026-05-23 10:52:34,614", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "shutting_down"}}' [60 bytes]"}
+{"timestamp": "2026-05-23 10:52:34,742", "level": "INFO", "message": "server closing"}
+{"timestamp": "2026-05-23 10:52:34,743", "level": "DEBUG", "message": "> CLOSE 1001 (going away) [2 bytes]"}
+{"timestamp": "2026-05-23 10:52:34,743", "level": "DEBUG", "message": "= connection is CLOSING"}
+{"timestamp": "2026-05-23 10:52:34,750", "level": "DEBUG", "message": "< CLOSE 1001 (going away) [2 bytes]"}
+{"timestamp": "2026-05-23 10:52:34,750", "level": "DEBUG", "message": "> EOF"}
+{"timestamp": "2026-05-23 10:52:34,750", "level": "DEBUG", "message": "x half-closing TCP connection"}
+{"timestamp": "2026-05-23 10:52:34,754", "level": "DEBUG", "message": "< EOF"}
+{"timestamp": "2026-05-23 10:52:34,754", "level": "DEBUG", "message": "= connection is CLOSED"}
+{"timestamp": "2026-05-23 10:52:34,755", "level": "INFO", "message": "server closed"}
+{"timestamp": "2026-05-23 10:52:51,249", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:52:51,250", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x10760b380>"}
+{"timestamp": "2026-05-23 10:52:51,250", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-23 10:52:51,250", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-23 10:52:51,250", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-23 10:52:51,250", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-23 10:52:51,250", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-23 10:52:51,254", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/json; charset=utf-8'), (b'Date', b'Sat, 23 May 2026 05:22:51 GMT'), (b'Content-Length', b'1328')])"}
+{"timestamp": "2026-05-23 10:52:51,254", "level": "INFO", "message": "HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-23 10:52:51,254", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'GET']>"}
+{"timestamp": "2026-05-23 10:52:51,254", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-23 10:52:51,254", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-23 10:52:51,254", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-23 10:52:51,255", "level": "DEBUG", "message": "Using selector: KqueueSelector"}
+{"timestamp": "2026-05-23 10:52:51,405", "level": "DEBUG", "message": "Environment variable FAISS_OPT_LEVEL is not set, so let's pick the instruction set according to the current CPU"}
+{"timestamp": "2026-05-23 10:52:51,405", "level": "INFO", "message": "Loading faiss."}
+{"timestamp": "2026-05-23 10:52:51,423", "level": "INFO", "message": "Successfully loaded faiss."}
+{"timestamp": "2026-05-23 10:52:51,436", "level": "INFO", "message": "server listening on 127.0.0.1:8765"}
+{"timestamp": "2026-05-23 10:52:52,363", "level": "DEBUG", "message": "= connection is CONNECTING"}
+{"timestamp": "2026-05-23 10:52:52,394", "level": "DEBUG", "message": "< GET / HTTP/1.1"}
+{"timestamp": "2026-05-23 10:52:52,394", "level": "DEBUG", "message": "< Sec-WebSocket-Version: 13"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "< Sec-WebSocket-Key: SzQ7a7A3ON4248DMpC1WpA=="}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "< Connection: Upgrade"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "< Upgrade: websocket"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "< Sec-WebSocket-Extensions: permessage-deflate; client_max_window_bits"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "< Host: 127.0.0.1:8765"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "> HTTP/1.1 101 Switching Protocols"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "> Date: Sat, 23 May 2026 05:22:52 GMT"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "> Upgrade: websocket"}
+{"timestamp": "2026-05-23 10:52:52,395", "level": "DEBUG", "message": "> Connection: Upgrade"}
+{"timestamp": "2026-05-23 10:52:52,396", "level": "DEBUG", "message": "> Sec-WebSocket-Accept: qLHef2BUtNcM/RG0RGb3/7UXq+U="}
+{"timestamp": "2026-05-23 10:52:52,396", "level": "DEBUG", "message": "> Sec-WebSocket-Extensions: permessage-deflate; server_max_window_bits=12; client_max_window_bits=12"}
+{"timestamp": "2026-05-23 10:52:52,396", "level": "DEBUG", "message": "> Server: Python/3.14 websockets/16.0"}
+{"timestamp": "2026-05-23 10:52:52,396", "level": "DEBUG", "message": "= connection is OPEN"}
+{"timestamp": "2026-05-23 10:52:52,396", "level": "INFO", "message": "connection open"}
+{"timestamp": "2026-05-23 10:52:52,713", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:52:55,421", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-23 10:52:55,422", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-23 10:52:55,487", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:53:05,660", "level": "DEBUG", "message": "< TEXT '{"type":"wake_trigger","data":{}}' [33 bytes]"}
+{"timestamp": "2026-05-23 10:53:05,674", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Yes?"}}' [57 bytes]"}
+{"timestamp": "2026-05-23 10:53:07,006", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:07,148", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "idle"}}' [51 bytes]"}
+{"timestamp": "2026-05-23 10:53:10,340", "level": "INFO", "message": "Processing audio with duration 00:00.720"}
+{"timestamp": "2026-05-23 10:53:10,352", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-23 10:53:10,352", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:00.720]"}
+{"timestamp": "2026-05-23 10:53:10,369", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:53:10,555", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:53:10,647", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "Okay."}}' [59 bytes]"}
+{"timestamp": "2026-05-23 10:53:10,652", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:10,653", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:53:10,653", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:53:10,654", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-23 10:53:10,654", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-23 10:53:10,654", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:53:10,655", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11ea19a90>"}
+{"timestamp": "2026-05-23 10:53:10,655", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:10,655", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-23 10:53:10,655", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:10,655", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-23 10:53:10,655", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:11,201", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Sat, 23 May 2026 05:23:11 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-23 10:53:11,203", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-23 10:53:11,203", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:11,485", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-23 10:53:11,485", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-23 10:53:11,485", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-23 10:53:11,545", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"... you with something?"}}' [83 bytes]"}
+{"timestamp": "2026-05-23 10:53:12,396", "level": "DEBUG", "message": "> PING 6a 3d 48 9f [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:53:12,396", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:53:12,397", "level": "DEBUG", "message": "< PONG 6a 3d 48 9f [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:53:12,398", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:53:13,771", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:17,702", "level": "INFO", "message": "Processing audio with duration 00:02.000"}
+{"timestamp": "2026-05-23 10:53:17,717", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-23 10:53:17,717", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:02.000]"}
+{"timestamp": "2026-05-23 10:53:17,721", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:53:18,023", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text...lp you in something."}}' [83 bytes]"}
+{"timestamp": "2026-05-23 10:53:18,025", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:18,025", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "thinking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:53:18,025", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "speaking"}}' [55 bytes]"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "close.started"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "close.complete"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "connect_tcp.started host='127.0.0.1' port=11434 local_address=None timeout=None socket_options=None"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x11ea1b250>"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "send_request_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "send_request_headers.complete"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "send_request_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "send_request_body.complete"}
+{"timestamp": "2026-05-23 10:53:18,026", "level": "DEBUG", "message": "receive_response_headers.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:18,298", "level": "DEBUG", "message": "receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Content-Type', b'application/x-ndjson'), (b'Date', b'Sat, 23 May 2026 05:23:18 GMT'), (b'Transfer-Encoding', b'chunked')])"}
+{"timestamp": "2026-05-23 10:53:18,299", "level": "INFO", "message": "HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK""}
+{"timestamp": "2026-05-23 10:53:18,299", "level": "DEBUG", "message": "receive_response_body.started request=<Request [b'POST']>"}
+{"timestamp": "2026-05-23 10:53:18,988", "level": "DEBUG", "message": "receive_response_body.complete"}
+{"timestamp": "2026-05-23 10:53:18,988", "level": "DEBUG", "message": "response_closed.started"}
+{"timestamp": "2026-05-23 10:53:18,988", "level": "DEBUG", "message": "response_closed.complete"}
+{"timestamp": "2026-05-23 10:53:19,057", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...quite a turn around!"}}' [80 bytes]"}
+{"timestamp": "2026-05-23 10:53:21,167", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"... you need help with?"}}' [95 bytes]"}
+{"timestamp": "2026-05-23 10:53:25,607", "level": "INFO", "message": "Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2."}
+{"timestamp": "2026-05-23 10:53:25,715", "level": "DEBUG", "message": "Active modality config: {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}"}
+{"timestamp": "2026-05-23 10:53:25,838", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:25,947", "level": "DEBUG", "message": "> TEXT '{"type": "status", "data": {"online_mode": true....65, "tts_speed": 1.0}}' [112 bytes]"}
+{"timestamp": "2026-05-23 10:53:30,101", "level": "INFO", "message": "Processing audio with duration 00:02.160"}
+{"timestamp": "2026-05-23 10:53:30,118", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-23 10:53:30,118", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:02.160]"}
+{"timestamp": "2026-05-23 10:53:30,122", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:53:30,396", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.079382 < -1.000000)"}
+{"timestamp": "2026-05-23 10:53:30,396", "level": "DEBUG", "message": "No speech threshold is met (0.604939 > 0.600000)"}
+{"timestamp": "2026-05-23 10:53:30,409", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text"...till here. Go ahead."}}' [78 bytes]"}
+{"timestamp": "2026-05-23 10:53:32,397", "level": "DEBUG", "message": "> PING 18 9e f0 fd [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:53:32,399", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:53:32,400", "level": "DEBUG", "message": "< PONG 18 9e f0 fd [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:53:32,400", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:53:32,837", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "listening"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:38,421", "level": "INFO", "message": "Processing audio with duration 00:02.800"}
+{"timestamp": "2026-05-23 10:53:38,441", "level": "INFO", "message": "VAD filter removed 00:00.000 of audio"}
+{"timestamp": "2026-05-23 10:53:38,441", "level": "DEBUG", "message": "VAD filter kept the following audio segments: [00:00.000 -> 00:02.800]"}
+{"timestamp": "2026-05-23 10:53:38,445", "level": "DEBUG", "message": "Processing segment at 00:00.000"}
+{"timestamp": "2026-05-23 10:53:38,775", "level": "DEBUG", "message": "Log probability threshold is not met with temperature 0.0 (-1.333599 < -1.000000)"}
+{"timestamp": "2026-05-23 10:53:39,126", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "user", "text": "Bye."}}' [58 bytes]"}
+{"timestamp": "2026-05-23 10:53:39,146", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "executing"}}' [56 bytes]"}
+{"timestamp": "2026-05-23 10:53:39,147", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Goodbye."}}' [61 bytes]"}
+{"timestamp": "2026-05-23 10:53:39,147", "level": "DEBUG", "message": "> TEXT '{"type": "chat", "data": {"role": "bot", "text": "Goodbye."}}' [61 bytes]"}
+{"timestamp": "2026-05-23 10:53:52,398", "level": "DEBUG", "message": "> PING ef 9d 68 b8 [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:53:52,400", "level": "DEBUG", "message": "% sent keepalive ping"}
+{"timestamp": "2026-05-23 10:53:52,401", "level": "DEBUG", "message": "< PONG ef 9d 68 b8 [binary, 4 bytes]"}
+{"timestamp": "2026-05-23 10:53:52,401", "level": "DEBUG", "message": "% received keepalive pong"}
+{"timestamp": "2026-05-23 10:53:58,323", "level": "DEBUG", "message": "> TEXT '{"type": "state_change", "data": {"state": "shutting_down"}}' [60 bytes]"}
+{"timestamp": "2026-05-23 10:53:58,323", "level": "DEBUG", "message": "< EOF"}
+{"timestamp": "2026-05-23 10:53:58,323", "level": "DEBUG", "message": "> EOF"}
+{"timestamp": "2026-05-23 10:53:58,324", "level": "DEBUG", "message": "< EOF"}
+{"timestamp": "2026-05-23 10:53:58,324", "level": "DEBUG", "message": "= connection is CLOSED"}
+{"timestamp": "2026-05-23 10:53:58,324", "level": "DEBUG", "message": "x half-closing TCP connection"}
+{"timestamp": "2026-05-23 10:53:58,324", "level": "INFO", "message": "server closing"}
+{"timestamp": "2026-05-23 10:53:58,324", "level": "INFO", "message": "server closed"}
